@@ -1,0 +1,112 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a smart timer",
+        "description": "Choose the original switch or light. New timers begin paused; configure at least one window before selecting Auto.",
+        "data": {
+          "name": "Timer name",
+          "target": "Switch or light"
+        }
+      }
+    },
+    "error": {
+      "invalid_target": "Choose a switch or light.",
+      "invalid_season": "Enter two valid MM-DD dates or leave both blank.",
+      "no_days": "Select at least one day.",
+      "invalid_range": "Latest time must be at or after earliest time.",
+      "invalid_end": "End must follow start, or enable next-day end.",
+      "duration_overnight": "Duration already crosses midnight when needed. Disable next-day end.",
+      "missing_sensor": "Choose a binary sensor."
+    },
+    "abort": {
+      "already_configured": "This device already has a timer."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Manage timer",
+        "menu_options": {
+          "add_window": "Add schedule window",
+          "edit_window": "Edit schedule window",
+          "delete_window": "Delete schedule window",
+          "settings": "Manual switching behaviour",
+          "event_rule": "Configure temporary sensor triggers"
+        }
+      },
+      "window": {
+        "title": "Schedule window",
+        "description": "Enable next-day end only for a genuine overnight window. Seasonal dates use MM-DD; leave both blank for all year. Days apply to the start date.",
+        "data": {
+          "name": "Window name",
+          "enabled": "Enabled",
+          "days": "Days",
+          "start_kind": "Start type",
+          "end_kind": "End type",
+          "overnight": "End on following day",
+          "season_start": "Season starts (MM-DD)",
+          "season_end": "Season ends (MM-DD)"
+        }
+      },
+      "edit_window": {
+        "title": "Edit a window",
+        "data": {
+          "window": "Window"
+        }
+      },
+      "delete_window": {
+        "title": "Delete a window",
+        "description": "Submitting removes the selected window immediately.",
+        "data": {
+          "window": "Window to delete"
+        }
+      },
+      "start_point": {
+        "title": "Start point",
+        "data": {
+          "time": "Time / earliest time",
+          "latest": "Latest time",
+          "solar": "Solar event",
+          "offset": "Offset (minutes)"
+        }
+      },
+      "end_point": {
+        "title": "End point",
+        "data": {
+          "time": "Time / earliest time",
+          "latest": "Latest time",
+          "solar": "Solar event",
+          "offset": "Offset (minutes)",
+          "minutes": "Duration (minutes)"
+        }
+      },
+      "settings": {
+        "title": "Manual switching",
+        "data": {
+          "manual_policy": "How to respond to external changes"
+        }
+      },
+      "event_rule": {
+        "title": "Temporary sensor triggers",
+        "description": "In Auto mode, any selected sensor matching the trigger state switches the target on for the configured period. Retriggering extends the period.",
+        "data": {
+          "enabled": "Enabled",
+          "state": "Trigger state",
+          "minutes": "Duration (minutes)",
+          "night_only": "Only after sunset and before sunrise",
+          "entities": "Binary sensors (choose one or more)"
+        }
+      }
+    },
+    "error": {
+      "invalid_target": "Choose a switch or light.",
+      "invalid_season": "Enter two valid MM-DD dates or leave both blank.",
+      "no_days": "Select at least one day.",
+      "invalid_range": "Latest time must be at or after earliest time.",
+      "invalid_end": "End must follow start, or enable next-day end.",
+      "duration_overnight": "Duration already crosses midnight when needed. Disable next-day end.",
+      "missing_sensor": "Choose at least one binary sensor."
+    }
+  }
+}

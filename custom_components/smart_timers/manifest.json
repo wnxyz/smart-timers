@@ -1,0 +1,18 @@
+{
+  "domain": "smart_timers",
+  "name": "Smart Timers",
+  "version": "0.1.1",
+  "documentation": "https://github.com/wnxyz/smart-timers#readme",
+  "codeowners": [
+    "@wnxyz"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http",
+    "sun"
+  ],
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "requirements": [],
+  "issue_tracker": "https://github.com/wnxyz/smart-timers/issues"
+}
