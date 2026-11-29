@@ -1,0 +1,48 @@
+[project]
+site_name = "Smart Timers"
+site_description = "Documentation for the Smart Timers Home Assistant integration and dashboard cards."
+site_url = "https://wnxyz.github.io/smart-timers/"
+repo_url = "https://github.com/wnxyz/smart-timers"
+repo_name = "wnxyz/smart-timers"
+edit_uri = "edit/main/docs/"
+docs_dir = "docs"
+site_dir = "site"
+use_directory_urls = false
+nav = [
+  {"Overview" = "index.md"},
+  {"Getting started" = [{"Installation" = "installation.md"}, {"Quick start" = "quick-start.md"}]},
+  {"User guide" = [{"Schedules and overrides" = "schedules.md"}, {"Dashboard cards" = "cards.md"}, {"Multiple properties" = "remote.md"}, {"Troubleshooting" = "troubleshooting.md"}]},
+  {"Project" = [{"Changelog" = "changelog.md"}, {"Road to v1.0.0" = "roadmap.md"}, {"Release readiness" = "release-readiness.md"}, {"Development" = "development.md"}]}
+]
+exclude_docs = """
+/_config.yml
+/_layouts/
+/_data/
+/assets/site.css
+"""
+
+[project.theme]
+variant = "classic"
+logo = "assets/icon.svg"
+favicon = "assets/icon.svg"
+features = ["content.code.copy", "content.action.edit", "navigation.sections", "navigation.top", "search.highlight"]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "blue grey"
+accent = "teal"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "blue grey"
+accent = "teal"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.validation]
+invalid_links = true
+invalid_link_anchors = true

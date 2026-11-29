@@ -1,8 +1,3 @@
----
-layout: default
-title: "Troubleshooting and migration checks"
----
-
 # Troubleshooting and migration checks
 
 ## Pilot checklist

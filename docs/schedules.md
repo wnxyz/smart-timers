@@ -1,8 +1,3 @@
----
-layout: default
-title: "Schedules and overrides"
----
-
 # Schedules and overrides
 
 ## Example schedules

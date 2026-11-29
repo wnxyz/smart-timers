@@ -1,15 +1,10 @@
----
-layout: default
-title: "Installation"
----
-
 # Installation
 
 > Back up Home Assistant first. Smart Timers is a development preview; start with a non-critical light. Do not run competing schedule automations.
 
 ## Marketplace / HACS
 
-Add `https://github.com/wnxyz/smart-timers` as a custom repository, category Integration. Use Settings > Marketplace on Home Assistant 2026.11 or later, or HACS on compatible earlier releases. Install the release and restart when prompted. For an existing manual installation, back up first and retain all config entries and storage. Do not uninstall or recreate existing timers. See the manual instructions above for initial setup.
+Add `https://github.com/wnxyz/smart-timers` as a custom repository, category Integration. Use Settings > Marketplace on Home Assistant 2026.11 or later, or HACS on compatible earlier releases. Install a published release and restart when prompted. Until a versioned release is published, use the manual installation method. For an existing manual installation, back up first and retain all config entries and storage. Do not uninstall or recreate existing timers. See the manual instructions below for initial setup.
 
 Install [Smart Timers Cards](https://github.com/wnxyz/smart-timers-cards) separately as a Dashboard repository for managed frontend updates. Remove only the old manually registered Smart Timers JavaScript resource when switching to the managed one. Do not register both copies. The backend still bundles the older-compatible static route as a fallback.
 
