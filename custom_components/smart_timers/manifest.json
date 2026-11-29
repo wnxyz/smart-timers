@@ -1,8 +1,6 @@
 {
   "domain": "smart_timers",
   "name": "Smart Timers",
-  "version": "0.1.1",
-  "documentation": "https://github.com/wnxyz/smart-timers#readme",
   "codeowners": [
     "@wnxyz"
   ],
@@ -11,8 +9,10 @@
     "http",
     "sun"
   ],
+  "documentation": "https://github.com/wnxyz/smart-timers#readme",
   "integration_type": "service",
   "iot_class": "local_push",
+  "issue_tracker": "https://github.com/wnxyz/smart-timers/issues",
   "requirements": [],
-  "issue_tracker": "https://github.com/wnxyz/smart-timers/issues"
+  "version": "0.1.1"
 }
