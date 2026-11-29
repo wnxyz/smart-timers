@@ -1,7 +1,10 @@
 from pathlib import Path
 from homeassistant.components.http import StaticPathConfig
+from homeassistant.helpers import config_validation as cv
 from .const import DOMAIN, PLATFORMS
 from .controller import TimerController
+
+CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 
 
 async def async_setup(hass, config):
