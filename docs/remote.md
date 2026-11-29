@@ -1,8 +1,3 @@
----
-layout: default
-title: "Multiple properties"
----
-
 # Multiple properties
 
 Smart Timers runs on the Home Assistant instance where the controlled switch or light is located. A remote dashboard may display and send commands to imported timer entities, but the remote integration remains responsible for schedules and overrides.

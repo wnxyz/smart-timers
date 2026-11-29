@@ -1,17 +1,12 @@
----
-layout: default
-title: "Dashboard cards"
----
-
 # Dashboard cards
 
-![Illustrative card preview]({{ '/assets/cards-preview.svg' | relative_url }})
+![Illustrative card preview](assets/cards-preview.svg)
 
 Four dashboard cards for [Smart Timers](https://github.com/wnxyz/smart-timers). No additional frontend dependencies. Supports backend 0.1.0 and 0.1.1. Local and imported remote timer entities are supported.
 
 ## Installation
 
-Add `https://github.com/wnxyz/smart-timers-cards` as a custom repository of type Dashboard (plugin) in Marketplace (HA 2026.11+) or HACS. Install the release. In storage-mode dashboards the store registers the JavaScript resource; in YAML mode follow the displayed resource instructions. Remove any previous manual Smart Timers resource to avoid duplicate definitions. Refresh the browser. Existing dashboard card YAML stays the same.
+Add `https://github.com/wnxyz/smart-timers-cards` as a custom repository of type Dashboard (plugin) in Marketplace (HA 2026.11+) or HACS. Install a published release. Until one is available, use the manual method below. In storage-mode dashboards the store registers the JavaScript resource; in YAML mode follow the displayed resource instructions. Remove any previous manual Smart Timers resource to avoid duplicate definitions. Refresh the browser. Existing dashboard card YAML stays the same.
 
 For manual installation, copy `smart-timers-cards.js` into `/config/www/` and register `/local/smart-timers-cards.js?v=0.2.2` as a JavaScript Module. Use only one resource.
 

@@ -1,36 +1,27 @@
----
-layout: default
-title: "Local scheduling, made simple"
----
+# Smart Timers
 
-# Local scheduling, made simple
+Smart Timers is a local Home Assistant integration for scheduling switches and lights. It provides reusable schedule windows, temporary overrides and optional dashboard cards without requiring individual scheduling automations.
 
-<div class="hero" markdown="1">
-**Smart Timers** brings flexible scheduling and temporary overrides to Home Assistant switches and lights, without maintaining a separate automation for each schedule.
+**Development preview:** backend v0.1.1; cards v0.2.2. These are source versions, not a claim that a versioned GitHub release has already been published. Full Home Assistant runtime test coverage is not yet available.
 
-[Get started]({{ '/installation.html' | relative_url }}){: .cta}
+## Getting started
 
-Backend **0.1.1** · Dashboard cards **0.2.2** · Development preview
-</div>
+- [Installation](installation.md) – managed or manual installation, migration and upgrading.
+- [Quick start](quick-start.md) – configure your first timer.
+- [Schedules and overrides](schedules.md) – time windows, solar events, randomness, priorities and triggers.
+- [Dashboard cards](cards.md) – full, compact, inline and overview layouts.
+- [Multiple properties](remote.md) – remote controls with local scheduling.
+- [Troubleshooting](troubleshooting.md) – diagnostics and recovery.
 
-![Illustrative preview of Smart Timers compact and inline cards]({{ '/assets/cards-preview.svg' | relative_url }})
+## Project status
 
-## Explore the documentation
+Smart Timers is developed as two independently versioned repositories:
 
-<div class="tiles">
-<a href="{{ '/installation.html' | relative_url }}"><strong>Installation</strong><small>Install or migrate safely</small></a>
-<a href="{{ '/schedules.html' | relative_url }}"><strong>Schedules & overrides</strong><small>Build windows, random times and manual controls</small></a>
-<a href="{{ '/cards.html' | relative_url }}"><strong>Dashboard cards</strong><small>Choose and configure the four card layouts</small></a>
-<a href="{{ '/remote.html' | relative_url }}"><strong>Multiple properties</strong><small>Control remote timers without centralising schedules</small></a>
-<a href="{{ '/troubleshooting.html' | relative_url }}"><strong>Troubleshooting</strong><small>Test, diagnose and recover</small></a>
-<a href="{{ '/development.html' | relative_url }}"><strong>Development</strong><small>Source, tests and future releases</small></a>
-</div>
+| Component | Source version | Repository |
+| --- | --- | --- |
+| Integration | 0.1.1 | [smart-timers](https://github.com/wnxyz/smart-timers) |
+| Dashboard cards | 0.2.2 | [smart-timers-cards](https://github.com/wnxyz/smart-timers-cards) |
 
-## Designed for local control
+Both repositories use the MIT licence. Scheduling runs locally. See the [roadmap](roadmap.md) for planned work towards v1.0.0.
 
-- Multiple schedule windows, fixed and solar times, and randomised switching.
-- Temporary and permanent overrides, plus optional binary sensor triggers.
-- Four dashboard layouts with device-state illumination and a native icon selector.
-- Separate backend and dashboard releases.
-
-**Development preview:** test with non-critical lighting first. Full Home Assistant runtime tests are not yet available. Do not control heaters, freezers, life-safety equipment or critical loads.
+Start with non-critical lighting. Do not use this preview for heaters, freezers, life-safety equipment or other critical loads. Back up before upgrading.
